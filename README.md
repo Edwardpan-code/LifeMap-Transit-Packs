@@ -1,5 +1,7 @@
 # LifeMap public static transit packs
 
+**Offline city / country and rail station packs** bundled in the LifeMap app are published under [`offline/`](offline/README.md) (ODbL 1.0, with attribution).
+
 This repository hosts **public, user-independent transit data** for LifeMap Structured Transit. It contains no user Raw Location, user journey endpoints, photos, account state or analytics. LifeMap requests a coarse region pack and resolves individual journeys on device. The hosting URL is a replaceable input to its Resource Provider, not part of Train/Flight routing logic.
 
 ## Shanghai Maglev 2026-09-28 sample
